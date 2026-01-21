@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- BACKGROUND SHAPES -->
+  <div class="bg-shape shape1"></div>
+  <div class="bg-shape shape2"></div>
+
+  <!-- HEADER -->
+  <header>
+    <h1>AI Personalized Study Planner</h1>
+    <p>Design your study routine with Generative AI</p>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <div class="container">
+
+    <!-- INPUT -->
+    <div class="card input-card">
+      <h2>Student Inputs</h2>
+
+      <form id="plannerForm">
+        <label>Subjects</label>
+        <input type="text" id="subjects" placeholder="Math, Physics, Chemistry">
+
+        <label>Study Hours / Day</label>
+        <input type="number" id="hours" placeholder="3">
+
+        <label>Exam Date</label>
+        <input type="date" id="exam">
+
+        <label>Weak Subjects</label>
+        <input type="text" id="weak" placeholder="Math">
+
+        <button type="submit">Generate Study Plan</button>
+      </form>
+    </div>
+
+    <!-- OUTPUT -->
+    <div class="card output-card">
+      <h2>AI Generated Plan</h2>
+      <pre id="output">Your personalized study plan will appear here.</pre>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
